@@ -1,0 +1,6 @@
+.gradle/
+.gradle-tmp/
+build/
+out/
+*.iml
+.idea/
